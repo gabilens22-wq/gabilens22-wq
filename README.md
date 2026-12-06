@@ -1,67 +1,26 @@
-# Hello, I'm Gabriel! 👋
+# Hey, I'm Gabriel! 👋
 
-  Aspiring Developer | Technology Enthusiast
+**Aspiring Developer | Technology Enthusiast**
 
-I'm a curious person who enjoys exploring technology, learning new things, and understanding how things work behind the scenes.
+I'm a curious and calm person who enjoys technology, programming, and discovering how things work.
 
-Currently, I'm developing my skills in programming, web development, and computer systems. I enjoy experimenting, solving problems, and turning ideas into practical projects.
+Currently learning and improving my skills in web development, programming, and computer systems.
 
-I'm naturally calm and a little shy, but I value collaboration, respect, and a positive working environment. I believe that good development comes from continuous learning, patience, and teamwork.
+### 🛠️ Technologies & Tools
 
----
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
-  🛠️ Technologies & Tools
+### 🎯 A little about me
 
-  Programming & Web Development**
-
-- HTML
-- CSS
-- Python
-- PHP
-
-   Systems & Technology
-
-- Linux Terminal
-- Windows
-- Basic Computer Networking Concepts
-- Database Fundamentals
-- Cybersecurity Tools & Basic Analysis
-
-  Currently interested in learning more about:**
-
-- JavaScript
-- MySQL
-- Git & GitHub
-- Backend Development
-- Computer Networks
-- Cybersecurity
+- Always curious about new technologies.
+- Enjoy exploring systems and learning by experimenting.
+- Quiet by nature, collaborative by choice.
 
 ---
-
-  🔍 Beyond Programming
-
-I'm genuinely curious about technology beyond just writing code.
-
-I've spent time exploring Linux environments, using command-line tools, learning basic networking concepts, and experimenting with cybersecurity tools to understand their functionality and results.
-
-I enjoy discovering how systems work, exploring new technologies, and learning something new whenever I can.
-
----
-
-   🎯 My Goals
-
-- Improve my programming and problem-solving skills.
-- Build useful and meaningful projects.
-- Gain practical experience through real-world challenges.
-- Collaborate with other developers and learn from them.
-- Grow professionally in the technology field.
-
----
-
-  🤝 Let's Connect!
-
-I'm always open to learning, sharing ideas, and connecting with people who enjoy technology as much as I do.
-
-**Thanks for visiting my profile!**
 
 *Still learning, always curious.* 🚀
