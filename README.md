@@ -24,3 +24,7 @@ Currently learning and improving my skills in web development, programming, and 
 ---
 
 *Still learning, always curious.* 🚀
+
+### 📬Contacts
+
+  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contatogabriel.castrodev@gmail.com)
